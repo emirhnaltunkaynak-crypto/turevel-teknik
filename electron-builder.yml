@@ -1,0 +1,20 @@
+appId: tr.com.turevel.teknik
+productName: Turevel Teknik
+directories:
+  buildResources: build
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron.vite.config.*'
+  - '!{.gitignore,README.md,tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
+win:
+  executableName: turevel-teknik
+  target:
+    - nsis
+nsis:
+  artifactName: Turevel-Teknik-Kurulum-${version}.${ext}
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  shortcutName: Turevel Teknik
+  createDesktopShortcut: always
+npmRebuild: false
